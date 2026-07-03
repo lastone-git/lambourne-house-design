@@ -1,60 +1,21 @@
 {
-  "name": "lambourne-house-design",
-  "version": "0.1.0",
+  "name": "lambourne-house-theme",
+  "version": "1.0.0",
   "private": true,
-  "dependencies": {
-    "@lottiefiles/dotlottie-react": "^0.16.0",
-    "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^6.8.0",
-    "@testing-library/react": "^16.3.0",
-    "@testing-library/user-event": "^13.5.0",
-    "framer-motion": "^12.23.12",
-    "lucide-react": "^0.544.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
-    "react-player": "^3.3.2",
-    "react-scripts": "5.0.1",
-    "web-vitals": "^2.1.4"
-  },
+  "description": "Static Vercel export for the Lambourne House v1 WordPress theme.",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "build": "node scripts/build-static.mjs",
+    "build:static": "node scripts/build-static.mjs",
+    "build:css": "node scripts/build-css.mjs",
+    "watch:css": "node scripts/build-css.mjs --watch",
+    "styles": "node scripts/build-css.mjs",
+    "grunt": "grunt"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.4",
-    "@babel/preset-env": "^7.28.3",
-    "@babel/preset-react": "^7.27.1",
-    "@babel/preset-typescript": "^7.27.1",
-    "@types/react": "^18.3.24",
-    "@types/react-dom": "^18.3.7",
-    "babel-loader": "^10.0.0",
-    "cross-env": "^10.0.0",
-    "sass": "^1.92.1",
-    "typescript": "^4.9.5"
+    "grunt": "^1.6.1",
+    "sass": "^1.97.0"
   },
-  "overrides": {
-    "nth-check": "2.0.1",
-    "postcss": "8.4.38",
-    "webpack-dev-server": "4.15.2"
+  "engines": {
+    "node": ">=18"
   }
 }
